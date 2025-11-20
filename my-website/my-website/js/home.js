@@ -1,4 +1,4 @@
-const API_KEY = '250ad5fe8cf66f5c1845447124379156';
+const API_KEY = '603b75fddf9facc67e581c1fa74d3d8f';
     const BASE_URL = 'https://api.themoviedb.org/3';
     const IMG_URL = 'https://image.tmdb.org/t/p/original';
     let currentItem;
@@ -122,3 +122,4 @@ const API_KEY = '250ad5fe8cf66f5c1845447124379156';
 
 
     init();
+
